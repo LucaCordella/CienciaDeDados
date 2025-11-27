@@ -1,0 +1,63 @@
+{
+    "name": "Clareza Oceânica Profunda",
+    "dataColors": [
+        "#003C5C",
+        "#4A7C93",
+        "#FFC300",
+        "#E0474C",
+        "#949494",
+        "#5E876A",
+        "#3E5F8A",
+        "#C5A768"
+    ],
+    "textClasses": {
+        "label": {
+            "color": "#003C5C",
+            "fontFace": "Arial",
+            "fontSize": 10
+        },
+        "header": {
+            "color": "#003C5C",
+            "fontFace": "Arial",
+            "fontSize": 12
+        },
+        "title": {
+            "color": "#003C5C",
+            "fontFace": "Arial",
+            "fontSize": 16
+        }
+    },
+    "visualStyles": {
+        "*": {
+            "*": {
+                "background": [
+                    {
+                        "color": { "solid": { "color": "#FDFDFD" } },
+                        "transparency": 0
+                    }
+                ],
+                "visualHeader": [
+                    {
+                        "foreground": { "solid": { "color": "#003C5C" } }
+                    }
+                ],
+                "title": [
+                    {
+                        "alignment": "center",
+                        "color": { "solid": { "color": "#003C5C" } }
+                    }
+                ]
+            },
+            "card": {
+                "*": {
+                    "labels": [
+                        {
+                            "color": { "solid": { "color": "#949494" } }
+                        }
+                    ],
+                    "wordWrap": true
+                }
+            }
+        }
+    }
+}
